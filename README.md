@@ -1,6 +1,6 @@
 # 📊 📈 🏧 App Bank:  
 App for financial bank. 📈🏧  
-Financial, Consulting, Credit Bureau
+Financial, Consulting, Credit Bureau.  
 This README would normally document whatever steps are necessary to get the
 application up and running.
 
