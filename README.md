@@ -2,8 +2,10 @@
 App for financial bank. 📈🏧  
 Financial, Consulting, Credit Bureau.  
 This README would normally document whatever steps are necessary to get the
-application up and running.
-
+application up and running.  
+```
+Realy root, keep it simple
+```  
 Rails version: 8.0.2
 
 ```
